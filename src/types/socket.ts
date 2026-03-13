@@ -1,4 +1,4 @@
-import { role } from "./chat"
+import { role } from "./index"
 
 export type Event = {
     role: role
