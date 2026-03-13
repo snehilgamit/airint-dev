@@ -1,0 +1,77 @@
+
+> frontend@0.1.0 dev
+> next dev --turbopack
+
+   ▲ Next.js 15.5.4 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.0.20:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 869ms
+ ○ Compiling / ...
+ ✓ Compiled / in 11.1s
+ GET / 200 in 11533ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 4s
+ GET /dashboard 200 in 4252ms
+ ○ Compiling /sign-in ...
+ ✓ Compiled /sign-in in 4.2s
+ GET /sign-in 200 in 4324ms
+ ○ Compiling /sign-up ...
+ ✓ Compiled /sign-up in 3.9s
+ GET /sign-up 200 in 4084ms
+ ○ Compiling /pricing ...
+ ✓ Compiled /pricing in 4s
+ GET /pricing 200 in 4140ms
+ ○ Compiling /how-it-works ...
+ ✓ Compiled /how-it-works in 4.5s
+ GET /how-it-works 200 in 4606ms
+ ○ Compiling /interview/setup ...
+ ✓ Compiled /interview/setup in 3.6s
+ GET /interview/setup 200 in 3739ms
+ ○ Compiling /tools/resume ...
+ ✓ Compiled /tools/resume in 4.2s
+ GET /tools/resume 200 in 4318ms
+ GET /?_cb=1773400783935 200 in 202ms
+ GET /how-it-works 200 in 125ms
+ GET /how-it-works 200 in 115ms
+ GET /how-it-works?_cb=1773400783935 200 in 202ms
+ GET /interview/setup 200 in 115ms
+ GET /interview/setup?_cb=1773400783935 200 in 104ms
+ GET /dashboard 200 in 110ms
+ GET /dashboard?_cb=1773400783935 200 in 167ms
+ ⚠ Cross origin request detected from 3000-d92192fb-dfdd-4d76-8a5f-240cd56e9c3b.orchids.cloud to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 127ms
+ GET /?_cb=1773400783935 200 in 176ms
+ GET /sign-up 200 in 124ms
+ GET /dashboard 200 in 118ms
+ GET /dashboard?_cb=1773400783935 200 in 248ms
+ GET /sign-up?_cb=1773400783935 200 in 244ms
+ ✓ Compiled /interview/[slug]/results in 498ms
+ GET /interview/1/results 200 in 995ms
+ GET /interview/1/results 200 in 224ms
+ GET /interview/1/results 200 in 216ms
+ GET /interview/1/results?_cb=1773400783935 200 in 265ms
+ GET /dashboard 200 in 121ms
+ GET /dashboard?_cb=1773400783935 200 in 168ms
+ GET /interview/setup 200 in 110ms
+ GET /interview/setup?_cb=1773400783935 200 in 153ms
+ ○ Compiling /interview/[slug] ...
+ ✓ Compiled /interview/[slug] in 4.8s
+ GET /interview/frontend-1773400903619 200 in 5321ms
+ GET /interview/frontend-1773400909584 200 in 285ms
+ GET /interview/frontend-1773400909584?_cb=1773400783935 200 in 422ms
+ GET /interview/setup?_cb=1773400783935 200 in 177ms
+ GET / 200 in 134ms
+ GET /?_cb=1773400783935 200 in 214ms
+ GET /how-it-works 200 in 134ms
+ GET /pricing 200 in 128ms
+ GET /pricing?_cb=1773400783935 200 in 211ms
+ GET /tools/resume 200 in 123ms
+ GET /tools/resume?_cb=1773400783935 200 in 184ms
